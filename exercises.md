@@ -2093,6 +2093,8 @@ $$\bar X_i(n_i) = \frac{\sum_{j=1}^{n_i} X_{ij}}{n_i} \qquad S_i^2(n_i) = \frac{
 $$\bar X_1(n_1) - \bar X_2(n_2) \pm t_{\hat f,\,1-\alpha/2} \sqrt{\frac{S_1^2(n_1)}{n_1} + \frac{S_2^2(n_2)}{n_2}}$$
 עם מספר דרגות חופש משוערך (Welch, 1938):
 $$\hat f = \frac{\left[S_1^2(n_1)/n_1 + S_2^2(n_2)/n_2\right]^2}{\left[S_1^2(n_1)/n_1\right]^2/(n_1-1) + \left[S_2^2(n_2)/n_2\right]^2/(n_2-1)}$$
+> מספר דרגות חופש לא שלם? מעגלים **למטה** (שמרני: רווח סמך רחב יותר), או אינטרפולציה
+
 This is an old problem: comparing two systems with unequal and unknown variances, called the *Behrens–Fisher problem*.
 
 #### דוגמה (Welch)
@@ -2109,9 +2111,9 @@ This is an old problem: comparing two systems with unequal and unknown variances
 | 4 | 122.66 | 122.68 |
 | 5 | 127.23 | 119.40 |
 
-$$\bar x_1(5) = 125.57,\ \bar x_2(5) = 120.59 \qquad S_1^2(5) = 4.25,\ S_2^2(5) = 4.5$$
-$$\hat f = 7.99 \qquad t_{7.99,\,0.95} \approx t_{8,\,0.95} = 1.860$$
-> ברמת ביטחון של 90% מתקבל רווח סמך [2.66, 7.40]. כלומר, חלופה 2 טובה יותר מחלופה 1, וזולה ממנה ב-2.66 עד 7.40.
+$$\bar x_1(5) = 125.57,\ \bar x_2(5) = 120.59 \qquad S_1^2(5) = 4.00,\ S_2^2(5) = 3.76$$
+$$\hat f = 7.99 \qquad t_{7.99,\,0.95} = 1.860 \ \text{(אינטרפולציה)}$$
+> ברמת ביטחון של 90% מתקבל רווח סמך [2.66, 7.30]. כלומר, חלופה 2 טובה יותר מחלופה 1, וזולה ממנה ב-2.66 עד 7.30.
 
 #### סיכום — t מזווג ו-Welch
 שתי שיטות להשוואה בין 2 חלופות:

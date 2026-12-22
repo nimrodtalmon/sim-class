@@ -92,6 +92,7 @@
 - 57 | השוואה בין חלופות - טי מזווג | https://drive.google.com/file/d/1KOe_CNkRMqPaTDEOXVhHlRmPyJ4H_Ctu/view
 - 58 | השוואה בין חלופות - ולש (מתוקן) | https://drive.google.com/file/d/1UjNbzmIQtZzM7Za2wrAwhrBzbyBV_SKj/view
 - 59 | השוואה בין חלופות - סיכום שתי חלופות | https://drive.google.com/file/d/1k_WBgQQUSb79h5kjSJxhEfeHczIeRBxG/view
+- 60 | השוואה בין חלופות - הפחתת שונות | https://drive.google.com/file/d/1ZL6nFz59G5j3Iez8XudJcqsEi1iAbV2V/view
 - 61 | השוואה בין חלופות - סיכום שתי חלופות | https://drive.google.com/file/d/1XuZ8ExfZN04YgzHgKu7CyHud4zOUxCCt/view
 
 ## הרצאה 11

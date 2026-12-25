@@ -2775,10 +2775,8 @@ flowchart TD
 - וגם דיברנו על CRN והפחתת שונות
 
 ####
-!! סימולציה — סיכום
-SIMULATION — SUMMARY
-
-נמרוד טלמון
+![wide:זו לא מקטרת](slides/l1/pipe.jpg) ![wide:מטבעות](slides/l1/coins.jpg)
+![wide:המטריקס](slides/l1/matrix.jpg) ![wide:הנחיתה בהדסון](slides/l1/hudson.jpg) ![wide:פיצוץ](slides/l1/nuke.jpg)
 
 ### מצגת — AI וסימולציה
 
@@ -2814,8 +2812,10 @@ SIMULATION — SUMMARY
 - המאמר: [AI Scientists' Last Exam](https://arxiv.org/abs/2612.09490), עוד לא עבר שיפוט
 
 ####
-![wide:זו לא מקטרת](slides/l1/pipe.jpg) ![wide:מטבעות](slides/l1/coins.jpg)
-![wide:המטריקס](slides/l1/matrix.jpg) ![wide:הנחיתה בהדסון](slides/l1/hudson.jpg) ![wide:פיצוץ](slides/l1/nuke.jpg)
+!! סימולציה — סיכום
+SIMULATION — SUMMARY
+
+נמרוד טלמון
 
 ---
 
